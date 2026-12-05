@@ -1,0 +1,3630 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Oral Path 2 Midterm</title>
+    <meta http-equiv="Content-type" content="text/html;charset=UTF-8" />
+
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu",
+          "Droid Sans", sans-serif, "Meiryo";
+        padding: 0 12px;
+      }
+
+      table {
+        border-collapse: collapse;
+        margin-bottom: 24px;
+        width: 100%;
+      }
+      table > thead > tr > th,
+      table > tbody > tr > td {
+        padding: 5px 10px;
+      }
+      table > thead > tr > th {
+        text-align: left;
+        border-bottom: 1px solid;
+      }
+      table > tbody > tr + tr > td {
+        border-top: 1px solid;
+      }
+
+      .tooltip {
+        position: relative;
+        cursor: pointer;
+        display: inline-block;
+      }
+      .tooltip img {
+        display: none;
+        position: absolute;
+        width: var(--tooltip-img-width, 300px);
+        height: auto;
+        border: 2px solid #f00;
+        background: #ffffcc;
+        padding: 5px;
+        z-index: 10;
+        bottom: 100%;
+        left: 50%;
+        transform: translateX(10px);
+        max-width: 90vw; /* ✅ prevents image from exceeding viewport width */
+        max-height: 80vh; /* ✅ keeps image inside visible page vertically */
+        object-fit: contain;
+        box-sizing: border-box;
+      }
+
+      .tooltip[data-position="below"] img {
+        bottom: auto;
+        top: 100%;
+      }
+
+      .tooltip:hover img {
+        display: block;
+        /* Reposition if too close to top or bottom of viewport */
+        top: auto;
+        bottom: auto;
+      }
+
+      .blurred {
+        filter: blur(3px);
+        transition: filter 0.3s ease;
+      }
+
+      table td:not(:first-child),
+      table td li {
+        cursor: pointer;
+      }
+
+      summary {
+        font-size: 22px;
+        font-weight: bold;
+        cursor: pointer;
+        margin: 16px 0;
+      }
+
+      details {
+        border: 2px solid #444;
+        border-radius: 8px;
+        padding: 10px;
+        background: #f9f9f9;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Protected Content</h2>
+    <p>Please enter the password to view the content:</p>
+    <input type="password" id="password" placeholder="Enter password" />
+    <button onclick="checkPassword()">Submit</button>
+    <div id="content" style="display: none; margin-top: 20px">
+      <!-- <div> -->
+      <div class="blur-buttons">
+        <button id="blurAll">Blur All (Press spacebar to blur)</button>
+        <button id="unblurAll">Unblur All (Press spacebar to unblue)</button>
+        <button
+          id="shuffleAllTables"
+          title="Shuffle each table's rows within its own details block"
+        >
+          Shuffle Tables (Press z to shuffle)
+        </button>
+        <button
+          id="resetTables"
+          title="Reset all tables to their original order"
+        >
+          Reset Tables (Press X to unshuffle)
+        </button>
+        <button id="toggleDetails">Expand/Collapse All (Press E)</button>
+        <button
+          id="darkModeToggle"
+          style="
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            z-index: 9999;
+            padding: 8px 12px;
+            font-size: 14px;
+            cursor: pointer;
+          "
+        >
+          Dark mode
+        </button>
+      </div>
+      <br />
+      <details>
+        <summary>Lecture 1: Cysts of Soft Tissue</summary>
+        <table>
+          <thead>
+            <tr>
+              <th>Disease / Entity</th>
+              <th>Category</th>
+              <th>Typical Location &amp; Patient</th>
+              <th>Distinguishing Features</th>
+              <th>Histology / Management</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Double lip (macrochelia)</td>
+              <td>Variation of normal</td>
+              <td>
+                <ul>
+                  <li>Upper lip</li>
+                  <li>Redundant labial mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Redundant fold of labial mucosa that becomes obvious on
+                      smiling, forming a Cupid's bow shape</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Ascher syndrome = double lip + blepharochalasis +
+                      non-toxic thyroid enlargement</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>May be traumatic or syndromic</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Fordyce granules</td>
+              <td>Variation of normal (ectopic sebaceous glands)</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa</li>
+                  <li>Labial mucosa</li>
+                  <li>Retromolar pad</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Multiple small yellowish-white papules clustered on the
+                      mucosa</b
+                    >
+                  </li>
+                  <li><b>Sebaceous glands in the oral cavity</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>No treatment</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Leukoedema</td>
+              <td>Variation of normal</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa (most common)</li>
+                  <li>
+                    Lateral tongue, labial mucosa, floor of mouth,
+                    palatopharyngeal tissues
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Bilateral milky gray-white appearance</b></li>
+                  <li>
+                    <b>Diminishes or disappears when the tissue is stretched</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Benign; no treatment</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Macroglossia</td>
+              <td>Variation of normal</td>
+              <td>
+                <ul>
+                  <li>Tongue</li>
+                  <li>Commonly in children</li>
+                  <li>Mild to severe</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Enlargement of the tongue</b></li>
+                  <li>
+                    <b
+                      >Congenital causes: vascular malformation/hemangioma,
+                      lymphangioma, hemihyperplasia, cretinism, Down syndrome,
+                      neurofibromatosis I, MEN 2B, Beckwith-Wiedemann,
+                      mucopolysaccharidoses</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Acquired causes: edentulous state, amyloidosis,
+                      acromegaly, myxedema, angioedema, carcinoma/other
+                      neoplasms</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Severe cases may require reduction glossectomy</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Ankyloglossia</td>
+              <td>Developmental (congenital)</td>
+              <td>
+                <ul>
+                  <li>Lingual frenulum</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Unusually short, tight, or thick lingual frenulum
+                      attached near the tongue tip</b
+                    >
+                  </li>
+                  <li><b>Difficulty speaking (lisp) or eating</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Frenectomy</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lingual thyroid gland</td>
+              <td>Developmental (ectopic thyroid)</td>
+              <td>
+                <ul>
+                  <li>Posterior tongue</li>
+                  <li>Female predilection</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Vascular mass on the posterior tongue</b></li>
+                  <li>
+                    <b
+                      >In 70% of cases it is the patient's only thyroid
+                      tissue</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Thyroid scan with iodine isotopes used to locate thyroid
+                      tissue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Locate all thyroid tissue before any surgical intervention
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Fissured tongue</td>
+              <td>Variation of normal</td>
+              <td>
+                <ul>
+                  <li>Dorsum of tongue</li>
+                  <li>Localized or entire surface</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Deep grooves 2-6 mm deep</b></li>
+                  <li>
+                    <b
+                      >Usually asymptomatic; symptomatic cases have mild burning
+                      or soreness</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Associated with geographic tongue and
+                      Melkersson-Rosenthal syndrome</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Hereditary or acquired</li>
+                  <li>No treatment unless symptomatic</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Hairy tongue</td>
+              <td>Variation of normal (acquired)</td>
+              <td>
+                <ul>
+                  <li>Dorsum of tongue, filiform papillae</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Accumulation of keratin on elongated filiform papillae</b
+                    >
+                  </li>
+                  <li>
+                    <b>Coating may be white-yellow or dark brown-black</b>
+                  </li>
+                  <li>
+                    <b
+                      >Risk factors: poor oral hygiene, tobacco, medications,
+                      excessive tea and coffee, xerostomia, radiation therapy</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Remove risk factors</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Venous varix (varicosity)</td>
+              <td>Acquired vascular malformation</td>
+              <td>
+                <ul>
+                  <li>Lower lip</li>
+                  <li>Older patients</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Dilated, superficially placed blood vessel</b></li>
+                  <li>
+                    <b>Purplish nodule that feels firm if a thrombus forms</b>
+                  </li>
+                  <li><b>Multiple lesions are called varicosities</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>No treatment required</li>
+                  <li>Cosmetic removal with laser</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lingual varicosities ("caviar tongue")</td>
+              <td>Variation of normal</td>
+              <td>
+                <ul>
+                  <li>Ventral surface of tongue</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Clustered purplish-blue enlarged veins on the underside
+                      of the tongue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Benign</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Epstein pearls (palatal cyst of the newborn)</td>
+              <td>Oral cyst of the newborn</td>
+              <td>
+                <ul>
+                  <li>Palate of newborns</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Pearly white inclusions formed when epithelial remnants
+                      are entrapped during palatal fusion</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Self-resolving</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Bohn's nodules</td>
+              <td>Oral cyst of the newborn</td>
+              <td>
+                <ul>
+                  <li>Buccal and lingual dental ridges of newborns</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Arise from remnants of mucous glands</b></li>
+                  <li><b>Scattered white nodules on the alveolar ridges</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Self-resolving</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Dental lamina cyst (gingival cyst of the newborn)</td>
+              <td>Oral cyst of the newborn</td>
+              <td>
+                <ul>
+                  <li>Alveolar ridges of newborns</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Arises from epithelial rests of forming teeth</b></li>
+                  <li><b>May be bilateral on the ridge</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Self-resolving</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Gingival cyst of the adult</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Facial aspect of gingiva, canine-premolar region</li>
+                  <li>Middle-aged adults</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Arises from rests of dental lamina (rests of Serres)</b>
+                  </li>
+                  <li>
+                    <b>Dome-shaped translucent swelling, can be blue or gray</b>
+                  </li>
+                  <li>
+                    <b
+                      >Found only in gingival tissue, so NO radiographic
+                      appearance</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Histology mimics lateral periodontal cyst</b></li>
+                  <li>
+                    Thin non-keratinizing lining with alternating nodular
+                    thickenings and clear cells
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lymphoepithelial cyst</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Floor of mouth</li>
+                  <li>Ventral and posterior lateral tongue</li>
+                  <li>Palatine tonsils, soft palate</li>
+                  <li>Teens and children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Small yellowish-white papule or nodule</b></li>
+                  <li><b>Occurs where lymphoid tissue is prominent</b></li>
+                  <li><b>No radiographic appearance</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Cyst wall contains lymphoid follicles</b></li>
+                  <li>
+                    Lined by stratified squamous or respiratory epithelium with
+                    debris in the lumen
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Branchial cleft cyst</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Lateral neck along sternocleidomastoid muscle</li>
+                  <li>Adolescence and young adulthood</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Fluctuant mass on the lateral portion of the neck</b>
+                  </li>
+                  <li>
+                    <b>Enlarges with trauma or respiratory tract infection</b>
+                  </li>
+                  <li>
+                    <b
+                      >May show tenderness with localized lymph node
+                      enlargement, or drain as a fistula if infected</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Lined by stratified squamous or pseudostratified respiratory
+                    epithelium with lymphoid follicles in the wall
+                  </li>
+                  <li>Surgical excision</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Nasolabial cyst (nasoalveolar cyst)</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Anterior mucobuccal fold</li>
+                  <li>Middle-aged female predilection</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >As it enlarges, the ala of the nose is displaced
+                      superiorly on the affected side</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Complete surgical removal</li>
+                  <li>Rare chance of recurrence</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Epidermoid cyst</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>More common on skin, rare in oral cavity</li>
+                  <li>Can be associated with hair follicles</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Fluctuant submucosal or subcutaneous nodule</b></li>
+                  <li><b>Foul-smelling contents due to keratin scales</b></li>
+                  <li>
+                    <b
+                      >Multiple epidermoid cysts on the skin are a clinical
+                      feature of Gardner syndrome, requiring long-term
+                      follow-up</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >AKA infundibular cyst, sebaceous cyst, pilar cyst
+                      (scalp)</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Lined by orthokeratinized epithelium with keratin scales
+                      in the lumen</b
+                    >
+                  </li>
+                  <li>No skin appendages in the wall</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Dermoid cyst</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Midline of the floor of mouth</li>
+                  <li>Children, teens, and young adults</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>"Doughy" or "rubbery" consistency on palpation</b></li>
+                  <li>
+                    <b
+                      >Derived from all three germ layers, so it is an example
+                      of a teratoma</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Relation to geniohyoid muscle decides presentation: mass
+                      beneath the tongue if above it, mass below the chin
+                      ("double chin") if below it</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >A cyst above the geniohyoid can elevate the tongue and
+                      obstruct the oropharynx, affecting swallowing and
+                      breathing</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Cyst wall contains skin appendages: sebaceous glands,
+                      sweat glands, hair follicles</b
+                    >
+                  </li>
+                  <li>
+                    Lined by orthokeratinized epithelium with keratin scales
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Thyroglossal duct cyst</td>
+              <td>Soft tissue developmental cyst</td>
+              <td>
+                <ul>
+                  <li>Midline of the neck</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Forms from a persistent thyroglossal duct</b></li>
+                  <li>
+                    <b>Fluctuant mass that moves when the patient swallows</b>
+                  </li>
+                  <li><b>Can form a fistula if infected</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Cyst wall may contain aggregates of thyroid follicles</b>
+                  </li>
+                  <li>
+                    Lining is respiratory or stratified squamous epithelium
+                  </li>
+                  <li>
+                    Treated by the Sistrunk procedure (cyst plus involved
+                    portion of hyoid bone)
+                  </li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+      <br />
+      <details>
+        <summary>Lecture 2: Physical and Chemical Injury</summary>
+        <table>
+          <thead>
+            <tr>
+              <th>Disease / Entity</th>
+              <th>Category</th>
+              <th>Typical Location &amp; Patient</th>
+              <th>Distinguishing Features</th>
+              <th>Histology / Management</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Linea alba</td>
+              <td>Traumatic (friction) keratosis</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa</li>
+                  <li>Bilateral</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Bilateral white line running along the buccal mucosa
+                      exactly at the occlusal plane of the posterior teeth</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>No treatment required</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Morsicatio mucosae oris (chronic mucosal chewing)</td>
+              <td>Traumatic (self-induced)</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa = morsicatio buccarum</li>
+                  <li>Lips = morsicatio labiorum</li>
+                  <li>Tongue = morsicatio linguarum</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Irregular, ragged white discoloration of the mucosa</b>
+                  </li>
+                  <li><b>Traumatic ulceration may also be present</b></li>
+                  <li>
+                    <b
+                      >Caused by habitual chronic chewing or biting of the
+                      mucosa</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: hyperkeratosis, acanthosis, and underlying
+                      fibrous connective tissue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Frictional keratosis</td>
+              <td>Traumatic (friction)</td>
+              <td>
+                <ul>
+                  <li>Lower lip</li>
+                  <li>Palate</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >White, thickened patch of mucosa at a site of chronic
+                      irritation</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Linear white band on the palate, corresponding exactly to
+                      the shape of the irritant</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Remove the source of friction</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Acute traumatic ulcer</td>
+              <td>Traumatic ulceration</td>
+              <td>
+                <ul>
+                  <li>Any oral soft tissue site</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Painful</b></li>
+                  <li><b>Yellow base with a red halo</b></li>
+                  <li><b>Clear history of trauma</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Heals in 7 to 10 days if the cause is eliminated</b>
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Chronic traumatic ulcer</td>
+              <td>Traumatic ulceration</td>
+              <td>
+                <ul>
+                  <li>Tongue is a common site</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Little or no pain</b></li>
+                  <li><b>Yellow base with an elevated, scarred margin</b></li>
+                  <li><b>History of trauma only if remembered</b></li>
+                  <li>
+                    <b
+                      >Delayed healing if irritated, especially on the tongue</b
+                    >
+                  </li>
+                  <li>
+                    <b>Clinically mimics carcinoma and infectious ulcers</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Biopsy when carcinoma cannot be excluded</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Traumatic ulceration, general</td>
+              <td>Traumatic ulceration</td>
+              <td>
+                <ul>
+                  <li>Any oral soft tissue site</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Most common lesion of the oral soft tissues</b></li>
+                  <li>
+                    <b
+                      >Etiology: physical (mechanical, self-induced,
+                      iatrogenic), chemical, or thermal</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Identify and remove the cause</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Traumatic ulceration, thermal (pizza burn)</td>
+              <td>Traumatic ulceration (thermal)</td>
+              <td>
+                <ul>
+                  <li>Palate</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Ulcer on the palate with a heart-shaped or food-shaped
+                      outline</b
+                    >
+                  </li>
+                  <li>
+                    <b>Red inflamed tissue with areas of white sloughing</b>
+                  </li>
+                  <li><b>Follows ingestion of hot food or liquid</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Supportive care and avoidance of the thermal source</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Formocresol burn</td>
+              <td>Traumatic ulceration (chemical, iatrogenic)</td>
+              <td>
+                <ul>
+                  <li>Gingiva and mucosa adjacent to a treated tooth</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Tissue necrosis secondary to leakage of endodontic
+                      material around a rubber dam clamp</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Whitish sloughy ulcer with underlying inflamed red tissue
+                      next to a recently treated molar</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Follows a dental procedure</li>
+                  <li>Supportive care until healing</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Dentifrice sloughing</td>
+              <td>Traumatic ulceration (chemical, iatrogenic)</td>
+              <td>
+                <ul>
+                  <li>Gingiva and mucosa exposed to dental products</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Superficial chemical burn associated with dental
+                      products</b
+                    >
+                  </li>
+                  <li><b>White sloughing of the mucosa</b></li>
+                  <li><b>Asymptomatic</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Histology shows sloughing stratified squamous epithelium
+                  </li>
+                  <li>Stop the offending product</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Mucosal burn</td>
+              <td>Traumatic ulceration (chemical)</td>
+              <td>
+                <ul>
+                  <li>Cheek or gingiva adjacent to the teeth</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Whitish-grey sloughing of the tissue</b></li>
+                  <li><b>Surrounding mucosa is inflamed and red</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Healing after removal of the chemical agent</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Electrical burn</td>
+              <td>Traumatic ulceration (electrical)</td>
+              <td>
+                <ul>
+                  <li>Lower lip and gingiva</li>
+                  <li>Children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Severe ulcerated, necrotic lesion of the lip and adjacent
+                      gum</b
+                    >
+                  </li>
+                  <li>
+                    <b>Surrounding swelling, redness, and discolored teeth</b>
+                  </li>
+                  <li>
+                    <b
+                      >Classic injury of a child chewing on an electrical
+                      cord</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Wound care and follow-up for scarring and growth disturbance
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Riga-Fede disease</td>
+              <td>Traumatic ulceration (self-induced)</td>
+              <td>
+                <ul>
+                  <li>Anterior ventral tongue of infants</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Traumatic ulcer on the anterior tongue of an infant</b>
+                  </li>
+                  <li><b>Injury caused by natal or deciduous teeth</b></li>
+                  <li><b>Can interfere with breastfeeding</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Smooth the incisal edges or extract the offending tooth
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>TUGSE / eosinophilic ulceration</td>
+              <td>Traumatic ulceration (persistent)</td>
+              <td>
+                <ul>
+                  <li>Tongue is the most common site</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Persistent ulcer present for more than 6 weeks</b></li>
+                  <li><b>May be associated with a traumatic event</b></li>
+                  <li><b>Can be symptomatic</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: ulcerated epithelium with granulation tissue
+                      and a mixed inflammatory infiltrate containing granulomas
+                      and eosinophils</b
+                    >
+                  </li>
+                  <li>Self-limiting but surgical removal promotes healing</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Oral mucositis (antineoplastic therapy)</td>
+              <td>
+                Iatrogenic (radiation, chemotherapy, targeted therapy,
+                immunotherapy)
+              </td>
+              <td>
+                <ul>
+                  <li>Any oral mucosa</li>
+                  <li>Patients receiving cancer therapy</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Inflammation and ulceration of the oral mucosa induced by
+                      radiation, chemotherapy, targeted therapy, or
+                      immunotherapy</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Risk factors include smoking, poor baseline oral hygiene,
+                      age, female sex, poor nutritional status, head and neck
+                      cancer, and higher dose, frequency, or duration of
+                      therapy</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Other acute complications: pain, xerostomia, dysgeusia,
+                      infections, lichenoid reactions, aphthous lesions</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Chronic complications: xerostomia, trismus, caries,
+                      osteoradionecrosis, medication-related necrosis of the
+                      jaw</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >WHO grades: 1 soreness with erythema, 2 erythema and
+                      ulcers but can swallow solids, 3 ulcers with extensive
+                      erythema and cannot swallow food, 4 alimentation not
+                      possible</b
+                    >
+                  </li>
+                  <li>
+                    Prevention: oral care, cryotherapy, hydrogel and calcium
+                    phosphate rinses, benzydamine, low-level laser
+                  </li>
+                  <li>
+                    Uncomplicated care: bland rinses, viscous lidocaine, diet
+                    modification, morphine mouthwash, systemic opiates
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Exfoliative cheilitis</td>
+              <td>Traumatic / factitial</td>
+              <td>
+                <ul>
+                  <li>Vermillion border of the lips</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Persistent scaling and flaking of the vermillion
+                      border</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Circumoral dermatitis with extension to perioral skin if
+                      chronic lip licking</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Causes: factitious cheilitis (licking, biting, picking),
+                      ointment pseudo-cheilitis, cheilitis glandularis,
+                      candidiasis, hypervitaminosis A, photosensitivity</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Stop the habit and treat the underlying cause</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Smoker's melanosis</td>
+              <td>Pigmentation associated with injury</td>
+              <td>
+                <ul>
+                  <li>Anterior facial gingiva</li>
+                  <li>Buccal mucosa</li>
+                  <li>Hard palate</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Melanin pigmentation of the oral mucosa in smokers</b>
+                  </li>
+                  <li>
+                    <b
+                      >Melanin binds to noxious substances in tobacco,
+                      stimulating melanocytes to produce melanin</b
+                    >
+                  </li>
+                  <li>
+                    <b>Irregular speckled brown patches against pink mucosa</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Smoking cessation</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Amalgam tattoo</td>
+              <td>Pigmentation associated with injury</td>
+              <td>
+                <ul>
+                  <li>Gingiva and mucosa adjacent to amalgam-restored teeth</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Traumatic implantation of amalgam into soft tissue</b>
+                  </li>
+                  <li>
+                    <b
+                      >Dark blue-black discoloration of the gingiva or mucosa</b
+                    >
+                  </li>
+                  <li>
+                    <b>Small radiopaque structures visible on radiographs</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>No treatment needed if the diagnosis is certain</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Intentional metallic implantation</td>
+              <td>Pigmentation (factitial)</td>
+              <td>
+                <ul>
+                  <li>Attached gingiva of the anterior teeth</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Deep purplish-black, almost metallic discoloration of a
+                      broad zone of gingiva</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Self-implanted metal, so the pigmentation does not follow
+                      a single vessel or a restoration</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Patient education</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Intentional tattoo</td>
+              <td>Pigmentation (factitial)</td>
+              <td>
+                <ul>
+                  <li>Labial mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Ink tattoo on the inner lip forming recognizable letters
+                      or shapes</b
+                    >
+                  </li>
+                  <li>
+                    <b>Pigment is placed deliberately rather than by trauma</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Cosmetic removal if desired</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Drug-induced pigmentation</td>
+              <td>Pigmentation (drug related)</td>
+              <td>
+                <ul>
+                  <li>Hard palate</li>
+                  <li>Tongue</li>
+                  <li>Oral mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Diffuse brown to blue-black pigmentation of mucosa or
+                      palate</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Causative drugs: tetracyclines, tranquilizers,
+                      antimalarials such as Plaquenil, estrogen,
+                      chemotherapeutic agents, antiretrovirals</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Review medications and consider substitution</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Tetracycline staining of teeth</td>
+              <td>Pigmentation (drug related)</td>
+              <td>
+                <ul>
+                  <li>Teeth exposed during development</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Yellow, gray-blue, or banded intrinsic staining of the
+                      dentition</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Banding follows the timing of tetracycline or minocycline
+                      exposure during tooth formation</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Cosmetic bleaching or restorations</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lead intoxication (plumbism)</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Gingiva and oral mucosa</li>
+                  <li>Exposure from old paint and water pipes</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Burton's line at the gingival margin</b></li>
+                  <li><b>Tremoring of the tongue</b></li>
+                  <li><b>Excessive salivation and metallic taste</b></li>
+                  <li>
+                    <b
+                      >Lead accumulates in bone and teeth and causes kidney,
+                      bone marrow, and CNS dysfunction</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Remove the source of exposure and chelation therapy</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Mercury intoxication (acrodynia, Swift or pink disease)</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Gingiva and oral mucosa</li>
+                  <li>Small percentage from amalgam restorations</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Oral ulceration, discolored gingiva, premature tooth
+                      loss</b
+                    >
+                  </li>
+                  <li><b>Excessive salivation and metallic taste</b></li>
+                  <li>
+                    <b
+                      >CNS features of tremors, memory loss, delirium,
+                      irritability, and abnormal behavior described as mad as a
+                      hatter</b
+                    >
+                  </li>
+                  <li><b>Cold clammy skin with a red pruritic rash</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Remove exposure and refer for systemic care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Silver intoxication (argyria)</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Gingiva and oral mucosa</li>
+                  <li>History of colloidal silver or silver nitrate cautery</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Slate-blue gingiva and blue-black discoloration of the
+                      oral mucosa</b
+                    >
+                  </li>
+                  <li><b>Pigmentation of the skin and sclera of the eye</b></li>
+                  <li><b>Bluish-gray metallic hue of sun-exposed skin</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>No effective reversal, so stop the exposure</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Bismuth intoxication</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Oral tissues and gingiva</li>
+                  <li>Exposure from Pepto-Bismol or surgical packs</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b>Blackish-brown discoloration of the oral tissues</b>
+                  </li>
+                  <li><b>Stomatitis</b></li>
+                  <li>
+                    <b
+                      >Discoloration of the skin and conjunctiva with
+                      delirium</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Stop the bismuth-containing product</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Arsenic intoxication</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Gingiva and dorsum of the tongue</li>
+                  <li>Historic use for asthma and skin disorders</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Excessive salivation and ulcerative stomatitis</b></li>
+                  <li><b>Dorsal hyperkeratosis of the tongue</b></li>
+                  <li>
+                    <b
+                      >Human carcinogen causing arsenical keratoses, basal cell
+                      and squamous cell carcinoma, and diffuse macular
+                      hyperpigmentation</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Stop exposure and monitor for malignant change</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Gold intoxication (chrysiasis)</td>
+              <td>Systemic metal intoxication</td>
+              <td>
+                <ul>
+                  <li>Oral mucosa</li>
+                  <li>
+                    Patients treated with gold for rheumatoid arthritis or gold
+                    restorations
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Oral mucositis</b></li>
+                  <li>
+                    <b
+                      >Slate-blue discoloration of sun-exposed skin called
+                      chrysiasis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Alopecia, loss of fingernails, and exfoliative
+                      dermatitis</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Discontinue gold therapy</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Oral piercing complications</td>
+              <td>Traumatic (factitial)</td>
+              <td>
+                <ul>
+                  <li>Tongue, lips, buccal mucosa, uvula</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Jewelry-related bleeding, nerve damage, and local or
+                      systemic infection</b
+                    >
+                  </li>
+                  <li><b>Risk of transmission of infectious diseases</b></li>
+                  <li>
+                    <b>Allergic reaction to metal and aspiration of jewelry</b>
+                  </li>
+                  <li>
+                    <b>Chipped teeth, hypersalivation, and gingival trauma</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Counsel on removal and oral hygiene</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Marijuana use</td>
+              <td>Illicit drug use</td>
+              <td>
+                <ul>
+                  <li>Periodontium, dentition, oral mucosa, tongue</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Xerostomia</b></li>
+                  <li>
+                    <b>Increased risk of periodontal disease and caries</b>
+                  </li>
+                  <li><b>Epithelial changes and gingival enlargement</b></li>
+                  <li>
+                    <b
+                      >Increased risk of head and neck cancer and squamous cell
+                      carcinoma</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Risk-factor counseling and preventive care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Methamphetamine-related caries</td>
+              <td>Illicit drug use</td>
+              <td>
+                <ul>
+                  <li>Anterior and posterior teeth, often widespread</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Severe, blackened, rapidly destructive caries with broken
+                      down crowns</b
+                    >
+                  </li>
+                  <li><b>Associated xerostomia and poor oral hygiene</b></li>
+                  <li>
+                    <b>Mucosal leukoplakia and palatal lesions may coexist</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Restorative and preventive dental care plus substance
+                    cessation
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Cocaine use</td>
+              <td>Illicit drug use</td>
+              <td>
+                <ul>
+                  <li>Gingiva and palatal mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Ischemic and necrotic mucosal damage from
+                      vasoconstriction</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Inflammatory gingival lesions and palatal perforation in
+                      advanced cases</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Substance cessation and supportive care</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+      <br />
+      <details>
+        <summary>Lecture 3: Allergies and Immunology Diseases</summary>
+        <table>
+          <thead>
+            <tr>
+              <th>Disease / Entity</th>
+              <th>Category</th>
+              <th>Typical Location &amp; Patient</th>
+              <th>Distinguishing Features</th>
+              <th>Histology / Management</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Recurrent aphthous stomatitis (causes and associations)</td>
+              <td>Immunologic / inflammatory</td>
+              <td>
+                <ul>
+                  <li>Any non-keratinized oral mucosa</li>
+                  <li>Recurrent episodes</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Recurrent painful ulceration with no single cause,
+                      triggered by hormonal changes, stress, trauma, allergies,
+                      nutritional deficiency, or chronic systemic disease</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Systemic associations: gastric bypass, inflammatory bowel
+                      disease, Crohn disease, celiac sprue, ulcerative colitis,
+                      vitamin B, folate, iron, and zinc deficiency, HIV, cyclic
+                      neutropenia, Behcet syndrome, reactive arthritis</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Diagnosis is clinical, with workup of underlying systemic
+                    disease when recurrent
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Minor aphthous ulcer</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Non-keratinized mucosa</li>
+                  <li>Most common subtype</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Small round ulcer with a white-yellow center and red
+                      halo</b
+                    >
+                  </li>
+                  <li><b>Heals in 7 to 10 days</b></li>
+                  <li><b>Heals without scarring</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical steroids and symptomatic care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Major aphthous ulcer (Sutton's disease)</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Posterior region of the oral cavity</li>
+                  <li>Often involves the soft palate and pharynx</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Larger, deeper ulcer than the minor form</b></li>
+                  <li><b>Prolonged healing time of 2 to 6 weeks</b></li>
+                  <li><b>May heal with scarring</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical or intralesional steroids</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Herpetiform aphthous ulcers</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Any oral mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Multiple small ulcers that exist in crops</b></li>
+                  <li><b>Not caused by herpesvirus despite the name</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical steroids and symptomatic care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Behcet syndrome</td>
+              <td>Immunologic (vasculitis)</td>
+              <td>
+                <ul>
+                  <li>Oral cavity, genitalia, eyes, skin, CNS, and vessels</li>
+                  <li>Japanese, Turkish, or Eastern males</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Linked to HLA-B51 with recurrent oral aphthous-like
+                      ulcers as the required finding</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Diagnosis requires recurrent oral ulceration plus two
+                      extraoral findings, including a positive pathergy test</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Genital ulcers that may heal with scarring, corneal
+                      ulceration, and posterior uveitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Skin lesions include acne, erythema nodosum, pustules,
+                      and folliculitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Vascular thrombosis and GI symptoms such as abdominal
+                      pain and diarrhea</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Topical or intralesional steroids, topical tacrolimus,
+                    colchicine, dapsone
+                  </li>
+                  <li>
+                    Rarely lethal from lung and CNS hemorrhage or bowel
+                    perforation from vasculitis
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Reactive arthritis (Reiter syndrome)</td>
+              <td>Immunologic</td>
+              <td>
+                <ul>
+                  <li>Oral cavity, eyes, joints, skin, and genitals</li>
+                  <li>
+                    Young men, especially with HIV/AIDS or exposure to specific
+                    bacterial infections
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Linked to HLA-B27 with the classic triad of nongonococcal
+                      urethritis, conjunctivitis, and arthritis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Aphthous-like ulcers anywhere in the oral cavity plus
+                      geographic tongue</b
+                    >
+                  </li>
+                  <li><b>Balanitis circinata on the glans penis</b></li>
+                  <li>
+                    <b
+                      >Diagnosis requires peripheral arthritis lasting longer
+                      than 1 month with genital and ocular manifestations</b
+                    >
+                  </li>
+                  <li><b>TMJ involvement can erode the condylar head</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Treat the underlying infection and control joint and ocular
+                    inflammation
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Granulomatosis with polyangiitis (GPA)</td>
+              <td>Immunologic (autoimmune vasculitis)</td>
+              <td>
+                <ul>
+                  <li>
+                    Upper and lower respiratory tract, kidneys, skin, and mucosa
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Antineutrophil cytoplasmic antibodies attack proteinase-3
+                      and myeloperoxidase of neutrophils</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Necrotizing granulomatous process with upper respiratory
+                      findings of nasal drainage, epistaxis, and saddle nose
+                      deformity</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Lower respiratory findings of cough and hemoptysis plus
+                      glomerulonephritis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Oral findings: strawberry gingivitis, oral ulceration,
+                      and palatal perforation</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: zones of necrosis, neutrophilic
+                      microabscesses, eosinophils, multinucleated giant cells
+                      forming granulomatous inflammation, and necrotizing
+                      vasculitis</b
+                    >
+                  </li>
+                  <li>
+                    Generalized, limited (respiratory only), and superficial
+                    (skin and mucosa) forms
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Extranodal NK/T-cell lymphoma (midline granuloma)</td>
+              <td>Neoplastic (immunologic presentation)</td>
+              <td>
+                <ul>
+                  <li>
+                    Midfacial region including the palate and nasal cavity
+                  </li>
+                  <li>
+                    Middle-aged and older males of Asian or Latin American
+                    descent
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Destructive process of the midfacial region with
+                      progressive non-healing ulceration</b
+                    >
+                  </li>
+                  <li><b>Strong association with Epstein-Barr virus</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Histology shows angiocentric and angiodestructive lymphoid
+                    infiltrate with vascular necrosis
+                  </li>
+                  <li>Referral for oncologic management</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Cyclic neutropenia</td>
+              <td>Immunodeficiency</td>
+              <td>
+                <ul>
+                  <li>Gingiva, periodontium, and oral mucosa</li>
+                  <li>Children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Rare blood disorder with cyclic depletion of
+                      neutrophils</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Autosomal dominant inheritance with the ELANE gene at
+                      19p13.3</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Oral ulcers, early tooth exfoliation, periodontal
+                      disease, and severe gingival inflammation</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Cervical lymphadenopathy, weakness, fever, and increased
+                      risk of infection</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    G-CSF, antibiotics, and increased oral hygiene efforts
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Drug reaction (stomatitis medicamentosa)</td>
+              <td>Immunologic (systemic drug allergy)</td>
+              <td>
+                <ul>
+                  <li>Any oral mucosa</li>
+                  <li>Patients taking the offending systemic medication</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Reaction to a systemic drug, most often NSAIDs and COX-2
+                      inhibitors, antihypertensives, antihyperlipidemics,
+                      antigout drugs, antibiotics, and antiarthritic drugs</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Presents as fixed drug eruption, nonspecific erosive or
+                      aphthous-like lesions, or anaphylactic stomatitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Can mimic autoimmune disease as lupus-like eruptions,
+                      lichenoid drug reaction, or pemphigus and pemphigoid-like
+                      ulceration</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Discontinue the offending drug</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Contact allergy (stomatitis venenata)</td>
+              <td>Immunologic (type IV hypersensitivity)</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa and mucosa contacting the allergen</li>
+                  <li>
+                    Example triggers are cinnamon-flavored candy, toothpaste,
+                    and denture base materials
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Reactive lesion caused by a topical antigen in direct
+                      contact with mucosa</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Ulcers surrounded by erythema and occasionally white
+                      striations</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Clinically similar to lichen planus, so the history of a
+                      contactant is the key clue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: hyperkeratotic atrophic epithelium and a
+                      superficial and deep perivascular infiltrate of
+                      lymphocytes and plasma cells with occasional eosinophils,
+                      germinal centers, and foreign-body giant cells</b
+                    >
+                  </li>
+                  <li>
+                    Replace the offending agent or restoration, then use topical
+                    steroids or topical immunomodulators
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Orofacial granulomatosis</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lips, gingiva, and oral mucosa</li>
+                  <li>Association with Crohn disease and sarcoidosis</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Group of disorders showing nonspecific granulomatous
+                      inflammation</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Causes include idiopathic, foreign body reaction, immune
+                      response, allergens and food, Crohn disease, sarcoidosis,
+                      tuberculosis, and deep fungal infection</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Lip swelling with fissuring and nodular gingival
+                      enlargement</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Identify and treat the underlying systemic or infectious
+                    cause
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Melkersson-Rosenthal syndrome</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lips, face, and tongue</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Classic triad of granulomatous enlargement of the lip or
+                      lips, Bell palsy, and fissured tongue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Steroid therapy and supportive facial nerve care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Sarcoidosis</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lungs, lymph nodes, eyes, skin, salivary glands</li>
+                  <li>May involve the lips</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Acute symptoms: fever, anorexia, respiratory issues,
+                      polyarthritis, vision problems, and skin lesions</b
+                    >
+                  </li>
+                  <li>
+                    <b>Chronic symptoms: dry cough and chest discomfort</b>
+                  </li>
+                  <li><b>Persistent lip enlargement</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: collections of non-caseating granulomas within
+                      fibrous connective tissue with multinucleated giant cells,
+                      histiocytes, and lymphocytes</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Special stains are required to rule out microbial
+                      organisms because other granulomatous diseases look
+                      identical</b
+                    >
+                  </li>
+                  <li>
+                    Corticosteroids are first line, with methotrexate,
+                    azathioprine, or TNF-alpha antagonists as steroid-sparing
+                    agents
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lofgren syndrome (subacute sarcoidosis)</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Chest, skin of the shins and ankles</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Triad of erythema nodosum, bilateral hilar
+                      lymphadenopathy, and fever</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Usually self-limiting, with steroids for severe disease
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Heerfordt syndrome (uveoparotid fever)</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Parotid glands, eyes, and facial nerve</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Tetrad of fever, parotid enlargement, anterior uveitis,
+                      and facial paralysis</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Systemic steroids</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Angioedema (overview)</td>
+              <td>Immunologic / non-immunologic edema</td>
+              <td>
+                <ul>
+                  <li>
+                    Lips, tongue, facial tissue, throat, and respiratory tract
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Diffuse and rapid edema of the lips, tongue, or facial
+                      tissue</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Can affect the larynx and respiratory tract, making
+                      airway obstruction the main danger</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Types are allergic, ACE inhibitor-induced, and
+                      complement-pathway associated which may be hereditary or
+                      acquired</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Secure the airway first, then treat according to the
+                    specific type
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Allergic angioedema</td>
+              <td>Immunologic (IgE mediated)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, tongue</li>
+                  <li>Atopic patients and children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >IgE-related rapid swelling of the lips and face after
+                      allergen exposure</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >May be accompanied by urticaria and other anaphylactic
+                      features</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Antihistamines and corticosteroids are appropriate here,
+                    plus epinephrine if anaphylaxis
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>ACE inhibitor-induced angioedema</td>
+              <td>Non-allergic (bradykinin mediated)</td>
+              <td>
+                <ul>
+                  <li>Lips, tongue, pharynx, and larynx</li>
+                  <li>Patients taking ACE inhibitors</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Non-allergic angioedema from bradykinin accumulation
+                      because ACE is inhibited and cannot degrade bradykinin</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Bradykinin acts on the B2 receptor to cause vasodilation
+                      and increased permeability</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Massive tongue and lip swelling that can narrow the
+                      airway</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Antihistamines and corticosteroids do NOT work</b></li>
+                  <li>Maintain an open airway and give oxygen</li>
+                  <li>
+                    Fresh frozen plasma provides enzymes that metabolize
+                    bradykinin, and icatibant blocks bradykinin receptors
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Hereditary complement-pathway angioedema</td>
+              <td>Immunologic (complement pathway)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, airway, and gastrointestinal tract</li>
+                  <li>Autosomal dominant inheritance</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Type I is a reduction in C1 esterase inhibitor</b></li>
+                  <li>
+                    <b>Type II is improper function of C1 esterase inhibitor</b>
+                  </li>
+                  <li>
+                    <b
+                      >Attacks are often triggered by stress, trauma, or
+                      strenuous activity rather than by allergens</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Patients should carry a medical card or band with their
+                    disease information and avoid strenuous physical activity
+                  </li>
+                  <li>
+                    Prophylaxis with danazol, aprotinin, or tranexamic acid
+                  </li>
+                  <li>Infusion of C1-INH for acute attacks</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Acquired complement-pathway angioedema</td>
+              <td>Immunologic (complement pathway)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, and airway</li>
+                  <li>
+                    Patients with lymphoproliferative or autoimmune disease
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Caused by overconsumption of C1-INH in
+                      lymphoproliferative disease</b
+                    >
+                  </li>
+                  <li>
+                    <b>Caused by malfunctioning C1-INH in autoimmune disease</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Treat the underlying lymphoproliferative disorder</li>
+                  <li>Corticosteroids for those with autoimmune disease</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+      <br />
+      <details>
+        <summary>Lecture 4: Dermatologic Conditions</summary>
+        <table>
+          <thead>
+            <tr>
+              <th>Disease / Entity</th>
+              <th>Category</th>
+              <th>Typical Location &amp; Patient</th>
+              <th>Distinguishing Features</th>
+              <th>Histology / Management</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Recurrent aphthous stomatitis (causes and associations)</td>
+              <td>Immunologic / inflammatory</td>
+              <td>
+                <ul>
+                  <li>Any non-keratinized oral mucosa</li>
+                  <li>Recurrent episodes</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Recurrent painful ulceration with no single cause,
+                      triggered by hormonal changes, stress, trauma, allergies,
+                      nutritional deficiency, or chronic systemic disease</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Systemic associations: gastric bypass, inflammatory bowel
+                      disease, Crohn disease, celiac sprue, ulcerative colitis,
+                      vitamin B, folate, iron, and zinc deficiency, HIV, cyclic
+                      neutropenia, Behcet syndrome, reactive arthritis</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Diagnosis is clinical, with workup of underlying systemic
+                    disease when recurrent
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Minor aphthous ulcer</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Non-keratinized mucosa</li>
+                  <li>Most common subtype</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Small round ulcer with a white-yellow center and red
+                      halo</b
+                    >
+                  </li>
+                  <li><b>Heals in 7 to 10 days</b></li>
+                  <li><b>Heals without scarring</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical steroids and symptomatic care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Major aphthous ulcer (Sutton's disease)</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Posterior region of the oral cavity</li>
+                  <li>Often involves the soft palate and pharynx</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Larger, deeper ulcer than the minor form</b></li>
+                  <li><b>Prolonged healing time of 2 to 6 weeks</b></li>
+                  <li><b>May heal with scarring</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical or intralesional steroids</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Herpetiform aphthous ulcers</td>
+              <td>Recurrent aphthous stomatitis</td>
+              <td>
+                <ul>
+                  <li>Any oral mucosa</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Multiple small ulcers that exist in crops</b></li>
+                  <li><b>Not caused by herpesvirus despite the name</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Topical steroids and symptomatic care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Behcet syndrome</td>
+              <td>Immunologic (vasculitis)</td>
+              <td>
+                <ul>
+                  <li>Oral cavity, genitalia, eyes, skin, CNS, and vessels</li>
+                  <li>Japanese, Turkish, or Eastern males</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Linked to HLA-B51 with recurrent oral aphthous-like
+                      ulcers as the required finding</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Diagnosis requires recurrent oral ulceration plus two
+                      extraoral findings, including a positive pathergy test</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Genital ulcers that may heal with scarring, corneal
+                      ulceration, and posterior uveitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Skin lesions include acne, erythema nodosum, pustules,
+                      and folliculitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Vascular thrombosis and GI symptoms such as abdominal
+                      pain and diarrhea</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Topical or intralesional steroids, topical tacrolimus,
+                    colchicine, dapsone
+                  </li>
+                  <li>
+                    Rarely lethal from lung and CNS hemorrhage or bowel
+                    perforation from vasculitis
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Reactive arthritis (Reiter syndrome)</td>
+              <td>Immunologic</td>
+              <td>
+                <ul>
+                  <li>Oral cavity, eyes, joints, skin, and genitals</li>
+                  <li>
+                    Young men, especially with HIV/AIDS or exposure to specific
+                    bacterial infections
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Linked to HLA-B27 with the classic triad of nongonococcal
+                      urethritis, conjunctivitis, and arthritis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Aphthous-like ulcers anywhere in the oral cavity plus
+                      geographic tongue</b
+                    >
+                  </li>
+                  <li><b>Balanitis circinata on the glans penis</b></li>
+                  <li>
+                    <b
+                      >Diagnosis requires peripheral arthritis lasting longer
+                      than 1 month with genital and ocular manifestations</b
+                    >
+                  </li>
+                  <li><b>TMJ involvement can erode the condylar head</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Treat the underlying infection and control joint and ocular
+                    inflammation
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Granulomatosis with polyangiitis (GPA)</td>
+              <td>Immunologic (autoimmune vasculitis)</td>
+              <td>
+                <ul>
+                  <li>
+                    Upper and lower respiratory tract, kidneys, skin, and mucosa
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Antineutrophil cytoplasmic antibodies attack proteinase-3
+                      and myeloperoxidase of neutrophils</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Necrotizing granulomatous process with upper respiratory
+                      findings of nasal drainage, epistaxis, and saddle nose
+                      deformity</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Lower respiratory findings of cough and hemoptysis plus
+                      glomerulonephritis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Oral findings: strawberry gingivitis, oral ulceration,
+                      and palatal perforation</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: zones of necrosis, neutrophilic
+                      microabscesses, eosinophils, multinucleated giant cells
+                      forming granulomatous inflammation, and necrotizing
+                      vasculitis</b
+                    >
+                  </li>
+                  <li>
+                    Generalized, limited (respiratory only), and superficial
+                    (skin and mucosa) forms
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Extranodal NK/T-cell lymphoma (midline granuloma)</td>
+              <td>Neoplastic (immunologic presentation)</td>
+              <td>
+                <ul>
+                  <li>
+                    Midfacial region including the palate and nasal cavity
+                  </li>
+                  <li>
+                    Middle-aged and older males of Asian or Latin American
+                    descent
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Destructive process of the midfacial region with
+                      progressive non-healing ulceration</b
+                    >
+                  </li>
+                  <li><b>Strong association with Epstein-Barr virus</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Histology shows angiocentric and angiodestructive lymphoid
+                    infiltrate with vascular necrosis
+                  </li>
+                  <li>Referral for oncologic management</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Cyclic neutropenia</td>
+              <td>Immunodeficiency</td>
+              <td>
+                <ul>
+                  <li>Gingiva, periodontium, and oral mucosa</li>
+                  <li>Children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Rare blood disorder with cyclic depletion of
+                      neutrophils</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Autosomal dominant inheritance with the ELANE gene at
+                      19p13.3</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Oral ulcers, early tooth exfoliation, periodontal
+                      disease, and severe gingival inflammation</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Cervical lymphadenopathy, weakness, fever, and increased
+                      risk of infection</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    G-CSF, antibiotics, and increased oral hygiene efforts
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Drug reaction (stomatitis medicamentosa)</td>
+              <td>Immunologic (systemic drug allergy)</td>
+              <td>
+                <ul>
+                  <li>Any oral mucosa</li>
+                  <li>Patients taking the offending systemic medication</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Reaction to a systemic drug, most often NSAIDs and COX-2
+                      inhibitors, antihypertensives, antihyperlipidemics,
+                      antigout drugs, antibiotics, and antiarthritic drugs</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Presents as fixed drug eruption, nonspecific erosive or
+                      aphthous-like lesions, or anaphylactic stomatitis</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Can mimic autoimmune disease as lupus-like eruptions,
+                      lichenoid drug reaction, or pemphigus and pemphigoid-like
+                      ulceration</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Discontinue the offending drug</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Contact allergy (stomatitis venenata)</td>
+              <td>Immunologic (type IV hypersensitivity)</td>
+              <td>
+                <ul>
+                  <li>Buccal mucosa and mucosa contacting the allergen</li>
+                  <li>
+                    Example triggers are cinnamon-flavored candy, toothpaste,
+                    and denture base materials
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Reactive lesion caused by a topical antigen in direct
+                      contact with mucosa</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Ulcers surrounded by erythema and occasionally white
+                      striations</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Clinically similar to lichen planus, so the history of a
+                      contactant is the key clue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: hyperkeratotic atrophic epithelium and a
+                      superficial and deep perivascular infiltrate of
+                      lymphocytes and plasma cells with occasional eosinophils,
+                      germinal centers, and foreign-body giant cells</b
+                    >
+                  </li>
+                  <li>
+                    Replace the offending agent or restoration, then use topical
+                    steroids or topical immunomodulators
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Orofacial granulomatosis</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lips, gingiva, and oral mucosa</li>
+                  <li>Association with Crohn disease and sarcoidosis</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Group of disorders showing nonspecific granulomatous
+                      inflammation</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Causes include idiopathic, foreign body reaction, immune
+                      response, allergens and food, Crohn disease, sarcoidosis,
+                      tuberculosis, and deep fungal infection</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Lip swelling with fissuring and nodular gingival
+                      enlargement</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Identify and treat the underlying systemic or infectious
+                    cause
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Melkersson-Rosenthal syndrome</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lips, face, and tongue</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Classic triad of granulomatous enlargement of the lip or
+                      lips, Bell palsy, and fissured tongue</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Steroid therapy and supportive facial nerve care</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Sarcoidosis</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Lungs, lymph nodes, eyes, skin, salivary glands</li>
+                  <li>May involve the lips</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Acute symptoms: fever, anorexia, respiratory issues,
+                      polyarthritis, vision problems, and skin lesions</b
+                    >
+                  </li>
+                  <li>
+                    <b>Chronic symptoms: dry cough and chest discomfort</b>
+                  </li>
+                  <li><b>Persistent lip enlargement</b></li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Histology: collections of non-caseating granulomas within
+                      fibrous connective tissue with multinucleated giant cells,
+                      histiocytes, and lymphocytes</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Special stains are required to rule out microbial
+                      organisms because other granulomatous diseases look
+                      identical</b
+                    >
+                  </li>
+                  <li>
+                    Corticosteroids are first line, with methotrexate,
+                    azathioprine, or TNF-alpha antagonists as steroid-sparing
+                    agents
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Lofgren syndrome (subacute sarcoidosis)</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Chest, skin of the shins and ankles</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Triad of erythema nodosum, bilateral hilar
+                      lymphadenopathy, and fever</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Usually self-limiting, with steroids for severe disease
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Heerfordt syndrome (uveoparotid fever)</td>
+              <td>Immunologic / granulomatous</td>
+              <td>
+                <ul>
+                  <li>Parotid glands, eyes, and facial nerve</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Tetrad of fever, parotid enlargement, anterior uveitis,
+                      and facial paralysis</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Systemic steroids</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Angioedema (overview)</td>
+              <td>Immunologic / non-immunologic edema</td>
+              <td>
+                <ul>
+                  <li>
+                    Lips, tongue, facial tissue, throat, and respiratory tract
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Diffuse and rapid edema of the lips, tongue, or facial
+                      tissue</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Can affect the larynx and respiratory tract, making
+                      airway obstruction the main danger</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Types are allergic, ACE inhibitor-induced, and
+                      complement-pathway associated which may be hereditary or
+                      acquired</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Secure the airway first, then treat according to the
+                    specific type
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Allergic angioedema</td>
+              <td>Immunologic (IgE mediated)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, tongue</li>
+                  <li>Atopic patients and children</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >IgE-related rapid swelling of the lips and face after
+                      allergen exposure</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >May be accompanied by urticaria and other anaphylactic
+                      features</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Antihistamines and corticosteroids are appropriate here,
+                    plus epinephrine if anaphylaxis
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>ACE inhibitor-induced angioedema</td>
+              <td>Non-allergic (bradykinin mediated)</td>
+              <td>
+                <ul>
+                  <li>Lips, tongue, pharynx, and larynx</li>
+                  <li>Patients taking ACE inhibitors</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Non-allergic angioedema from bradykinin accumulation
+                      because ACE is inhibited and cannot degrade bradykinin</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Bradykinin acts on the B2 receptor to cause vasodilation
+                      and increased permeability</b
+                    >
+                  </li>
+                  <li>
+                    <b
+                      >Massive tongue and lip swelling that can narrow the
+                      airway</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Antihistamines and corticosteroids do NOT work</b></li>
+                  <li>Maintain an open airway and give oxygen</li>
+                  <li>
+                    Fresh frozen plasma provides enzymes that metabolize
+                    bradykinin, and icatibant blocks bradykinin receptors
+                  </li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Hereditary complement-pathway angioedema</td>
+              <td>Immunologic (complement pathway)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, airway, and gastrointestinal tract</li>
+                  <li>Autosomal dominant inheritance</li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li><b>Type I is a reduction in C1 esterase inhibitor</b></li>
+                  <li>
+                    <b>Type II is improper function of C1 esterase inhibitor</b>
+                  </li>
+                  <li>
+                    <b
+                      >Attacks are often triggered by stress, trauma, or
+                      strenuous activity rather than by allergens</b
+                    >
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    Patients should carry a medical card or band with their
+                    disease information and avoid strenuous physical activity
+                  </li>
+                  <li>
+                    Prophylaxis with danazol, aprotinin, or tranexamic acid
+                  </li>
+                  <li>Infusion of C1-INH for acute attacks</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td>Acquired complement-pathway angioedema</td>
+              <td>Immunologic (complement pathway)</td>
+              <td>
+                <ul>
+                  <li>Lips, face, and airway</li>
+                  <li>
+                    Patients with lymphoproliferative or autoimmune disease
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>
+                    <b
+                      >Caused by overconsumption of C1-INH in
+                      lymphoproliferative disease</b
+                    >
+                  </li>
+                  <li>
+                    <b>Caused by malfunctioning C1-INH in autoimmune disease</b>
+                  </li>
+                </ul>
+              </td>
+              <td>
+                <ul>
+                  <li>Treat the underlying lymphoproliferative disorder</li>
+                  <li>Corticosteroids for those with autoimmune disease</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+    <style>
+      /* same as before */
+      .blurred {
+        filter: blur(10px);
+        transition: filter 0.3s ease;
+      }
+
+      /* Make clickable cursor for td */
+      table td:not(:first-child) {
+        cursor: pointer;
+      }
+
+      /* li inside blurred td will inherit blur from parent */
+      table td.blurred li {
+        filter: inherit;
+      }
+
+      .blur-buttons {
+        text-align: center;
+        margin-bottom: 16px;
+      }
+      .blur-buttons button {
+        margin: 0 5px;
+        padding: 5px 12px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      .blur-section li {
+        cursor: pointer;
+        margin-bottom: 6px;
+      }
+
+      /* Blur effect same as td */
+      .blur-section li.blurred {
+        filter: blur(10px);
+        transition: filter 0.3s ease;
+      }
+
+      /* Override for bold text so it always stays clear */
+      .blur-section li.blurred b {
+        filter: none !important;
+      }
+
+      .blur-section .blur-target {
+        cursor: pointer;
+        display: inline-block;
+      }
+
+      .blurred {
+        filter: blur(10px);
+        transition: filter 0.3s ease;
+      }
+
+      body.dark {
+        background: #0f1115;
+        color: #e8eaf0;
+      }
+      body.dark table > thead > tr > th,
+      body.dark table > tbody > tr > td {
+        color: #e8eaf0;
+      }
+      body.dark table > thead > tr > th {
+        border-bottom: 1px solid #3a3f4a;
+      }
+      body.dark table > tbody > tr + tr > td {
+        border-top: 1px solid #3a3f4a;
+      }
+      body.dark details {
+        background: #151922;
+        border-color: #5a616f;
+      }
+      body.dark .blur-buttons button {
+        background: #1b2230;
+        border: 1px solid #3a4252;
+        color: #e8eaf0;
+      }
+      body.dark input {
+        background: #151922;
+        color: #e8eaf0;
+        border-color: #3a4252;
+      }
+      body.dark button {
+        background: #1b2230;
+        border: 1px solid #3a4252;
+        color: #e8eaf0;
+      }
+    </style>
+    <script>
+      // === BLUR LOGIC (delegated for reliability after resets) ===
+      document.addEventListener("DOMContentLoaded", () => {
+        // Delegated click: blur targets
+        document.addEventListener("click", (e) => {
+          const target = e.target;
+          // Blur targets: any table td except first-child, or elements with class 'blur-target'
+          const blurTarget =
+            target.closest("td:not(:first-child)") ||
+            target.closest(".blur-target");
+          if (blurTarget) {
+            blurTarget.classList.toggle("blurred");
+          }
+        });
+
+        // Space toggles all blurables
+        document.addEventListener("keydown", (event) => {
+          if (event.code === "Space") {
+            const blurCells = document.querySelectorAll(
+              "table td:not(:first-child), .blur-section .blur-target",
+            );
+            const allBlurred = Array.from(blurCells).every((cell) =>
+              cell.classList.contains("blurred"),
+            );
+            blurCells.forEach((cell) => {
+              if (allBlurred) cell.classList.remove("blurred");
+              else cell.classList.add("blurred");
+            });
+            event.preventDefault();
+          }
+        });
+
+        // Buttons (if present)
+        const blurAllBtn = document.getElementById("blurAll");
+        const unblurAllBtn = document.getElementById("unblurAll");
+        if (blurAllBtn) {
+          blurAllBtn.addEventListener("click", () => {
+            document
+              .querySelectorAll(
+                "table td:not(:first-child), .blur-section .blur-target",
+              )
+              .forEach((el) => el.classList.add("blurred"));
+          });
+        }
+        if (unblurAllBtn) {
+          unblurAllBtn.addEventListener("click", () => {
+            document
+              .querySelectorAll(
+                "table td:not(:first-child), .blur-section .blur-target",
+              )
+              .forEach((el) => el.classList.remove("blurred"));
+          });
+        }
+      });
+
+      // === CUSTOM HEADER ELEMENT (unchanged) ===
+      class MyHeader extends HTMLElement {
+        connectedCallback() {
+          const text = this.innerHTML.trim() || "Section Title";
+
+          this.innerHTML = `
+        <div
+          style="
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            --tooltip-img-width: 400px;
+          "
+        >
+          ${text}
+        </div>
+        <br />
+      `;
+        }
+      }
+      customElements.define("my-header", MyHeader);
+
+      // === PASSWORD CHECK (unchanged) ===
+      function checkPassword() {
+        const enteredPassword = document.getElementById("password").value;
+        const correctPassword = "";
+        if (enteredPassword === correctPassword) {
+          document.getElementById("content").style.display = "block";
+          document.querySelector("h2").style.display = "none";
+          document.querySelector("p").style.display = "none";
+          document.getElementById("password").style.display = "none";
+          event.target.style.display = "none";
+        } else {
+          alert("Incorrect password. Please try again.");
+        }
+      }
+
+      // === SHUFFLE LOGIC (per-table inside details blocks) ===
+      function shuffleRowsInTable(table) {
+        const tbody = table.querySelector("tbody");
+        if (!tbody) return;
+
+        const rows = Array.from(tbody.querySelectorAll("tr"));
+        if (rows.length <= 1) return;
+
+        // Detach all rows
+        rows.forEach((row) => tbody.removeChild(row));
+
+        // Fisher-Yates shuffle
+        for (let i = rows.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [rows[i], rows[j]] = [rows[j], rows[i]];
+        }
+
+        // Re-attach in new order
+        for (const row of rows) tbody.appendChild(row);
+      }
+
+      /* Capture the original order of rows for all tables inside details blocks (on page load) */
+      function captureOriginalOrder() {
+        const data = new Map();
+        document.querySelectorAll("details table").forEach((tbl) => {
+          const tbody = tbl.querySelector("tbody");
+          if (!tbody) return;
+          const order = Array.from(tbody.querySelectorAll("tr")).map((tr) =>
+            tr.cloneNode(true),
+          );
+          data.set(tbl, order);
+        });
+        return data;
+      }
+
+      /* Restore original order for all tables inside details blocks */
+      function resetTablesToOriginal(orderMap) {
+        orderMap.forEach((originalRows, tbl) => {
+          const tbody = tbl.querySelector("tbody");
+          if (!tbody) return;
+          // Remove current rows
+          const current = Array.from(tbody.querySelectorAll("tr"));
+          current.forEach((row) => tbody.removeChild(row));
+
+          // Append copies in original order
+          originalRows.forEach((row) => tbody.appendChild(row.cloneNode(true)));
+        });
+      }
+
+      /* Shuffle every table inside every details block independently */
+      function shuffleAllTablesInDetails() {
+        const detailsBlocks = document.querySelectorAll("details");
+        detailsBlocks.forEach((det) => {
+          det.querySelectorAll("table").forEach((tbl) => {
+            shuffleRowsInTable(tbl);
+          });
+        });
+      }
+
+      /* Wire up UI and keyboard shortcuts (Z to shuffle, X to reset) */
+      document.addEventListener("DOMContentLoaded", () => {
+        // Prepare original order snapshot
+        const originalOrder = captureOriginalOrder();
+
+        // Button handlers
+        const btnShuffle = document.getElementById("shuffleAllTables");
+        if (btnShuffle) {
+          btnShuffle.addEventListener("click", () => {
+            shuffleAllTablesInDetails();
+          });
+        }
+
+        const btnReset = document.getElementById("resetTables");
+        if (btnReset) {
+          btnReset.addEventListener("click", () => {
+            resetTablesToOriginal(originalOrder);
+          });
+        }
+
+        const btnToggleDetails = document.getElementById("toggleDetails");
+
+        if (btnToggleDetails) {
+          btnToggleDetails.addEventListener("click", () => {
+            const detailsBlocks = Array.from(
+              document.querySelectorAll("details"),
+            );
+            const allOpen = detailsBlocks.every((details) => details.open);
+
+            detailsBlocks.forEach((details) => {
+              details.open = !allOpen;
+            });
+          });
+        }
+
+        // Keyboard shortcuts
+        document.addEventListener("keydown", (event) => {
+          const key = event.key.toLowerCase();
+          if (key === "z") {
+            shuffleAllTablesInDetails();
+            event.preventDefault();
+          } else if (key === "x") {
+            resetTablesToOriginal(originalOrder);
+            event.preventDefault();
+          } else if (key === "e") {
+            const detailsBlocks = Array.from(
+              document.querySelectorAll("details"),
+            );
+            const allOpen = detailsBlocks.every((details) => details.open);
+
+            detailsBlocks.forEach((details) => {
+              details.open = !allOpen;
+            });
+
+            event.preventDefault();
+          }
+        });
+      });
+      (function () {
+        const toggle = document.getElementById("darkModeToggle");
+        if (!toggle) return;
+
+        // Load saved preference
+        const saved = localStorage.getItem("darkMode");
+        if (saved === "true") document.body.classList.add("dark");
+
+        function updateLabel() {
+          toggle.textContent = document.body.classList.contains("dark")
+            ? "Light mode"
+            : "Dark mode";
+        }
+        updateLabel();
+
+        toggle.addEventListener("click", () => {
+          document.body.classList.toggle("dark");
+          const isDark = document.body.classList.contains("dark");
+          localStorage.setItem("darkMode", String(isDark));
+          updateLabel();
+        });
+      })();
+    </script>
+  </body>
+</html>
